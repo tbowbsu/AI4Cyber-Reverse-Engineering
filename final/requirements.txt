@@ -1,0 +1,6 @@
+torch
+capstone
+pyelftools
+numpy
+matplotlib
+tqdm

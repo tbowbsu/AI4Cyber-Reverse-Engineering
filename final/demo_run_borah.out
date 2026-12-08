@@ -1,0 +1,94 @@
+Loading borah-base/default
+  Unloading conflict: gcc/9.2.0
+== 1. The stripped binary has no function names:
+nm: demo/out/inventory.stripped: no symbols
+
+== 2. Model predictions on the stripped binary:
+demo/out/inventory.stripped: 351 instructions in .text (stripped: no ground truth)
+predicted function starts: 10
+
+   address  P(start)  result        function (from symbols)
+    400720     0.953  predicted     
+    400760     0.988  predicted     
+    400790     0.990  predicted     
+    4007a0     0.998  predicted     
+    4007d0     0.997  predicted     
+    400820     1.000  predicted     
+    400890     0.999  predicted     
+    4008d0     0.965  predicted     
+    400900     0.999  predicted     
+    4009e0     0.999  predicted     
+
+   address  P(start)  mark           instruction
+    400702     0.000                 test rax, rax
+    400705     0.000                 je 0x400710
+    400707     0.000                 mov edi, 0x601058
+    40070c     0.000                 jmp rax
+    40070e     0.000                 nop 
+    400710     0.000                 ret 
+    400711     0.000                 nop dword ptr [rax + rax]
+    400716     0.002                 nop word ptr cs:[rax + rax]
+    400720     0.953  START          mov esi, 0x601058
+    400725     0.000                 sub rsi, 0x601058
+    40072c     0.000                 mov rax, rsi
+    40072f     0.000                 shr rsi, 0x3f
+    400733     0.000                 sar rax, 3
+    400737     0.000                 add rsi, rax
+    40073a     0.000                 sar rsi, 1
+    40073d     0.000                 je 0x400750
+    40073f     0.000                 mov eax, 0
+    400744     0.000                 test rax, rax
+    400747     0.000                 je 0x400750
+    400749     0.000                 mov edi, 0x601058
+    40074e     0.000                 jmp rax
+    400750     0.000                 ret 
+    400751     0.000                 nop dword ptr [rax + rax]
+    400756     0.000                 nop word ptr cs:[rax + rax]
+    400760     0.988  START          cmp byte ptr [rip + 0x2008f1], 0
+
+== 3. Same binary with symbols, so we can score the predictions:
+demo/out/inventory: 351 instructions in .text (symbols present: scoring against them)
+predicted function starts: 10
+true function starts:      9
+precision 0.700  recall 0.778  F1 0.737  (TP 7, FP 3, FN 2)
+
+   address  P(start)  result        function (from symbols)
+    400510     0.018  MISSED        main
+    400720     0.953  false alarm   
+    400760     0.988  false alarm   
+    400790     0.990  false alarm   
+    4007a0     0.998  correct       cmp_price
+    4007d0     0.997  correct       total_value
+    400820     1.000  correct       find_item
+    400890     0.999  correct       restock
+    4008d0     0.965  correct       checksum
+    400900     0.999  correct       print_report
+    4009e0     0.999  correct       __libc_csu_init
+    400a50     0.024  MISSED        __libc_csu_fini
+
+   address  P(start)  mark           instruction
+    400510     0.018  missed start   sub rsp, 0xf8   <main>
+    400517     0.000                 mov rax, rsi
+    40051a     0.000                 pxor xmm0, xmm0
+    40051e     0.000                 xor ecx, ecx
+    400520     0.000                 mov rsi, qword ptr [rip + 0x589]
+    400527     0.000                 mov qword ptr [rsp + 8], rcx
+    40052c     0.000                 xor ecx, ecx
+    40052e     0.000                 movabs rdx, 0x73746c6f62
+    400538     0.000                 mov qword ptr [rsp + 0x68], rcx
+    40053d     0.000                 xor ecx, ecx
+    40053f     0.000                 mov qword ptr [rsp + 0x28], rsi
+    400544     0.000                 mov rsi, qword ptr [rip + 0x56d]
+    40054b     0.000                 mov qword ptr [rsp], rdx
+    40054f     0.000                 movabs rdx, 0x7372616567
+    400559     0.000                 mov qword ptr [rsp + 0x58], rsi
+    40055e     0.000                 mov rsi, qword ptr [rip + 0x55b]
+    400565     0.000                 mov qword ptr [rsp + 0x98], rcx
+    40056d     0.000                 xor ecx, ecx
+    40056f     0.000                 mov qword ptr [rsp + 0x60], rdx
+    400574     0.000                 movabs rdx, 0x73676e69727073
+    40057e     0.000                 mov qword ptr [rsp + 0x88], rsi
+    400586     0.000                 mov rsi, qword ptr [rip + 0x53b]
+    40058d     0.000                 mov qword ptr [rsp + 0xc8], rcx
+    400595     0.000                 mov rcx, qword ptr [rip + 0x534]
+    40059c     0.000                 mov qword ptr [rsp + 0x90], rdx

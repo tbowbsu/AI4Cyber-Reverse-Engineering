@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Function start identification on unseen lua binaries (gcc and clang, O0--O3)}
+\label{tab:results}
+\begin{tabular}{lccc}
+\hline
+Method & Precision & Recall & F1 \\
+\hline
+Heuristic baseline (ret/padding) & 0.417 & 0.913 & 0.573 \\
+E1 handbook sampling & 0.633 & 0.555 & 0.591 \\
+E1 on handbook-style test & 0.977 & 0.958 & 0.967 \\
+E2a realistic windows & 0.943 & 0.901 & 0.922 \\
+E2b + Bi-LSTM fix & 0.963 & 0.915 & 0.938 \\
+E2c + weighted loss & 0.973 & 0.900 & 0.935 \\
+E3 trained on gcc only & 0.949 & 0.890 & 0.918 \\
+\hline
+\end{tabular}
+\end{table}

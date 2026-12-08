@@ -1,0 +1,19 @@
+FunBoundary demo handoff
+
+This package contains the demo code, the E2b model checkpoint, PalmTree resources,
+and the experiment results/figures. The E2b checkpoint was produced with the
+two-epoch quick experiment run, not the full training run.
+
+Run on Linux or WSL from this directory. The demo needs Python, Bash, gcc, strip,
+and nm.
+
+1. Create and activate a Python virtual environment using your system's usual
+   method.
+2. Install dependencies:
+   python3 -m pip install -r requirements.txt
+3. Run the demo:
+   bash demo/demo.sh O2
+
+The script compiles demo/inventory.c, tests the model on a stripped binary,
+then compares its predictions with the symbols in the unstripped binary.
+The results/ and figures/ directories contain the recorded experiment outputs.

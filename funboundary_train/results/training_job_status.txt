@@ -1,0 +1,5 @@
+JobID           JobName  Partition      State ExitCode    Elapsed 
+------------ ---------- ---------- ---------- -------- ---------- 
+3593040        fb-train     bsudfq  COMPLETED      0:0   00:34:44 
+3593040.bat+      batch             COMPLETED      0:0   00:34:44 
+3593040.ext+     extern             COMPLETED      0:0   00:34:44 

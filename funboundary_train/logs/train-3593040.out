@@ -1,0 +1,115 @@
+Loading borah-base/default
+  Unloading conflict: gcc/9.2.0
+train binaries: 24  test binaries (lua): 8
+baseline heuristic: {'precision': 0.4174750601995184, 'recall': 0.9133052378085491, 'f1': 0.5730204447802069, 'tp': 6068, 'fp': 8467, 'fn': 576}
+
+=== E1_handbook: 7,585 training samples, fix_alignment=False, weight=None
+  epoch  1  loss 0.2425  val P 0.000 R 0.000 F1 0.000
+  epoch  2  loss 0.0597  val P 0.954 R 0.926 F1 0.940
+  epoch  3  loss 0.0113  val P 0.972 R 0.963 F1 0.968
+  epoch  4  loss 0.0068  val P 0.985 R 0.968 F1 0.977
+  epoch  5  loss 0.0047  val P 0.987 R 0.985 F1 0.986
+  epoch  6  loss 0.0031  val P 0.992 R 0.982 F1 0.987
+  epoch  7  loss 0.0025  val P 0.991 R 0.985 F1 0.988
+  epoch  8  loss 0.0016  val P 0.992 R 0.989 F1 0.991
+  epoch  9  loss 0.0013  val P 0.987 R 0.993 F1 0.990
+  epoch 10  loss 0.0010  val P 0.993 R 0.982 F1 0.987
+  epoch 11  loss 0.0006  val P 0.992 R 0.992 F1 0.992
+  epoch 12  loss 0.0004  val P 0.992 R 0.984 F1 0.988
+  epoch 13  loss 0.0003  val P 0.992 R 0.987 F1 0.989
+  epoch 14  loss 0.0002  val P 0.989 R 0.991 F1 0.990
+  epoch 15  loss 0.0001  val P 0.991 R 0.991 F1 0.991
+  epoch 16  loss 0.0001  val P 0.991 R 0.991 F1 0.991
+  epoch 17  loss 0.0001  val P 0.992 R 0.989 F1 0.991
+  epoch 18  loss 0.0001  val P 0.991 R 0.991 F1 0.991
+  epoch 19  loss 0.0001  val P 0.991 R 0.991 F1 0.991
+  epoch 20  loss 0.0001  val P 0.991 R 0.992 F1 0.991
+  epoch 21  loss 0.0000  val P 0.989 R 0.992 F1 0.991
+  epoch 22  loss 0.0000  val P 0.989 R 0.991 F1 0.990
+  epoch 23  loss 0.0000  val P 0.991 R 0.989 F1 0.990
+  epoch 24  loss 0.0000  val P 0.989 R 0.991 F1 0.990
+  epoch 25  loss 0.0000  val P 0.989 R 0.992 F1 0.991
+  TEST (real lua windows): {'precision': 0.632944005496393, 'recall': 0.554635761589404, 'f1': 0.5912080859939033, 'tp': 3685, 'fp': 2137, 'fn': 2959}
+  TEST (test_handbook_style): {'precision': 0.9767481915260076, 'recall': 0.9581010305794898, 'f1': 0.9673347547974414, 'tp': 5671, 'fp': 135, 'fn': 248}
+
+=== E2a_real_orig: 51,494 training samples, fix_alignment=False, weight=None
+  epoch  1  loss 0.0307  val P 0.943 R 0.903 F1 0.922
+  epoch  2  loss 0.0040  val P 0.959 R 0.919 F1 0.939
+  epoch  3  loss 0.0030  val P 0.984 R 0.902 F1 0.941
+  epoch  4  loss 0.0026  val P 0.958 R 0.947 F1 0.953
+  epoch  5  loss 0.0023  val P 0.969 R 0.939 F1 0.954
+  epoch  6  loss 0.0018  val P 0.978 R 0.939 F1 0.958
+  epoch  7  loss 0.0016  val P 0.942 R 0.961 F1 0.951
+  epoch  8  loss 0.0014  val P 0.966 R 0.954 F1 0.960
+  epoch  9  loss 0.0011  val P 0.977 R 0.942 F1 0.959
+  epoch 10  loss 0.0010  val P 0.981 R 0.916 F1 0.947
+  epoch 11  loss 0.0009  val P 0.964 R 0.953 F1 0.958
+  epoch 12  loss 0.0008  val P 0.955 R 0.961 F1 0.958
+  TEST (real lua windows): {'precision': 0.9428346456692913, 'recall': 0.9011137868753762, 'f1': 0.9215022317992919, 'tp': 5987, 'fp': 363, 'fn': 657}
+
+=== E2b_real_fix: 51,494 training samples, fix_alignment=True, weight=None
+  epoch  1  loss 0.0267  val P 0.958 R 0.927 F1 0.942
+  epoch  2  loss 0.0029  val P 0.991 R 0.924 F1 0.956
+  epoch  3  loss 0.0019  val P 0.994 R 0.949 F1 0.971
+  epoch  4  loss 0.0013  val P 0.986 R 0.974 F1 0.980
+  epoch  5  loss 0.0009  val P 0.989 R 0.967 F1 0.978
+  epoch  6  loss 0.0007  val P 0.999 R 0.949 F1 0.973
+  epoch  7  loss 0.0006  val P 0.972 R 0.985 F1 0.979
+  epoch  8  loss 0.0005  val P 0.984 R 0.976 F1 0.980
+  epoch  9  loss 0.0004  val P 0.993 R 0.964 F1 0.979
+  epoch 10  loss 0.0004  val P 0.986 R 0.977 F1 0.981
+  epoch 11  loss 0.0004  val P 0.988 R 0.974 F1 0.981
+  epoch 12  loss 0.0003  val P 0.978 R 0.980 F1 0.979
+  TEST (real lua windows): {'precision': 0.9627693282636248, 'recall': 0.9146598434677905, 'f1': 0.9380981784501389, 'tp': 6077, 'fp': 235, 'fn': 567}
+
+=== E2c_real_wt: 51,494 training samples, fix_alignment=True, weight=5.0
+  epoch  1  loss 0.0388  val P 0.867 R 0.977 F1 0.919
+  epoch  2  loss 0.0052  val P 0.938 R 0.979 F1 0.958
+  epoch  3  loss 0.0034  val P 0.960 R 0.979 F1 0.969
+  epoch  4  loss 0.0023  val P 0.948 R 0.979 F1 0.963
+  epoch  5  loss 0.0017  val P 0.956 R 0.983 F1 0.969
+  epoch  6  loss 0.0012  val P 0.987 R 0.968 F1 0.978
+  epoch  7  loss 0.0011  val P 0.970 R 0.986 F1 0.978
+  epoch  8  loss 0.0009  val P 0.985 R 0.975 F1 0.980
+  epoch  9  loss 0.0009  val P 0.946 R 0.987 F1 0.966
+  epoch 10  loss 0.0006  val P 0.982 R 0.980 F1 0.981
+  epoch 11  loss 0.0005  val P 0.977 R 0.980 F1 0.978
+  epoch 12  loss 0.0008  val P 0.961 R 0.988 F1 0.975
+  TEST (real lua windows): {'precision': 0.972520325203252, 'recall': 0.900210716435882, 'f1': 0.9349695169610756, 'tp': 5981, 'fp': 169, 'fn': 663}
+
+=== E3_gcc_only: 25,376 training samples, fix_alignment=True, weight=5.0
+  epoch  1  loss 0.0715  val P 0.783 R 0.930 F1 0.850
+  epoch  2  loss 0.0086  val P 0.837 R 0.964 F1 0.896
+  epoch  3  loss 0.0048  val P 0.897 R 0.960 F1 0.927
+  epoch  4  loss 0.0036  val P 0.931 R 0.964 F1 0.947
+  epoch  5  loss 0.0024  val P 0.890 R 0.978 F1 0.932
+  epoch  6  loss 0.0021  val P 0.893 R 0.975 F1 0.932
+  epoch  7  loss 0.0020  val P 0.943 R 0.973 F1 0.958
+  epoch  8  loss 0.0013  val P 0.921 R 0.971 F1 0.945
+  epoch  9  loss 0.0007  val P 0.927 R 0.973 F1 0.950
+  epoch 10  loss 0.0008  val P 0.932 R 0.982 F1 0.956
+  epoch 11  loss 0.0010  val P 0.972 R 0.944 F1 0.958
+  epoch 12  loss 0.0009  val P 0.954 R 0.966 F1 0.960
+  TEST (real lua windows): {'precision': 0.9489402697495183, 'recall': 0.8895243829018663, 'f1': 0.9182722187694219, 'tp': 5910, 'fp': 318, 'fn': 734}
+
+all done -> results/results.json
+\begin{table}[t]
+\centering
+\caption{Function start identification on unseen lua binaries (gcc and clang, O0--O3)}
+\label{tab:results}
+\begin{tabular}{lccc}
+\hline
+Method & Precision & Recall & F1 \\
+\hline
+Heuristic baseline (ret/padding) & 0.417 & 0.913 & 0.573 \\
+E1 handbook sampling & 0.633 & 0.555 & 0.591 \\
+E1 on handbook-style test & 0.977 & 0.958 & 0.967 \\
+E2a realistic windows & 0.943 & 0.901 & 0.922 \\
+E2b + Bi-LSTM fix & 0.963 & 0.915 & 0.938 \\
+E2c + weighted loss & 0.973 & 0.900 & 0.935 \\
+E3 trained on gcc only & 0.949 & 0.890 & 0.918 \\
+\hline
+\end{tabular}
+\end{table}
+
+figures written to figures/
